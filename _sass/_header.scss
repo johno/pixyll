@@ -14,10 +14,6 @@
   font-size: $h2;
 }
 
-.site-nav {
-  padding-top: $nav-padding;
-}
-
 .site-header nav a {
   color: $nav-color;
 }
@@ -35,6 +31,11 @@
 
 .site-header nav a.nav-active {
   border-bottom: $nav-active-border-bottom;
+}
+
+.site-nav {
+  padding-top: 0;
+  margin-top: $nav-padding;
 }
 
 .site-nav a + a {
